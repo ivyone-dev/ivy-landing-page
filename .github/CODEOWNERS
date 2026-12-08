@@ -1,0 +1,4 @@
+# Code owners: GitHub automatically requests a review from these people
+# on every pull request into main (the PR author is skipped).
+# Only people with write access can be code owners.
+* @leonivyone @pk-interplay
